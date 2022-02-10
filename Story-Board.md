@@ -1,0 +1,1 @@
+This is our storyboard for part 2 of the project. The storyboard was created using the Figma design tool.
