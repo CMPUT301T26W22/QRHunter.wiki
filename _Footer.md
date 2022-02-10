@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/ui-design.PNG)
