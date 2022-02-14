@@ -1,7 +1,7 @@
 # Project Board From Part 2
 ## Stories to do
 ### Player
-![Player](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/Player.PNG)
+![Player](![Player](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/player.PNG))
 ### Game Codes
 ![Game Codes](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/gamecodes.PNG)
 ### Player Codes
