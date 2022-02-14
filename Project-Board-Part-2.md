@@ -19,6 +19,6 @@ Form the initial partial user stories into a backlog of the product's requiremen
 ![Privacy](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/privacy.png)
 ### Owner
 ![Owner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/owner.png)
-### Record of all cards with descriptions
-## Descriptions will be elaborated on during scrum meetings
-![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1)
+# Record of all cards with descriptions
+### Descriptions will be elaborated on during scrum meetings
+![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
