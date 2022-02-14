@@ -1,4 +1,5 @@
 # Project Board From Part 2
+Form the initial partial user stories into a backlog of the product's requirements. For each user story, its size in story points has been estimated, and denote its risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up to date throughout the project.They are numbered for easy reference. Note which stories will be released for the half-way checkpoint are marked as partone.
 ## Stories to do
 ### Player
 ![Player](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/player.png)
