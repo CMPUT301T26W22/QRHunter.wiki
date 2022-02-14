@@ -24,3 +24,5 @@ Form the initial partial user stories into a backlog of the product's requiremen
 ![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
 ![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
 ![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
+![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
+![](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/card1.png)
