@@ -1,3 +1,10 @@
 The Documentation for our initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators.
 ![User](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc1.png)
 ![QRCode](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc2.png)
+![Owner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc3.png)
+![Device](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc4.png)
+![Database](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc5.png)
+![ImageFile](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc6.png)
+![CameraScanner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc7.png)
+![Map](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc8.png)
+![ScoringSystem](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/crc9.png)
