@@ -3,7 +3,7 @@
 - Owen
 - Shovo
 - Sergey
-- Shukanta
+- Sukanta
 
 # Agenda
 - fix up UML
