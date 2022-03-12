@@ -1,7 +1,6 @@
 # Attendees
 - Imtisal
 - Owen
-- Shovo
 - Sergey
 - Sukanta
 
@@ -13,5 +12,5 @@
 - update project board
 
 # Discussion
-- 
-- 
+- fixed up UML
+- demoed QRcode login and login setup
