@@ -19,3 +19,7 @@ The current state of the backlog of the product's requirements. For each user st
 ![Privacy](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/part3board/privacy.png)
 ### Owner
 ![Owner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/part3board/owner.png)
+### Done
+![Owner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/part3board/done.png)
+### Demoed
+![Owner](https://github.com/CMPUT301T26W22/QRHunter/blob/main/images/part3board/demoed.png)
