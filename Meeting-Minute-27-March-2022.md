@@ -13,7 +13,7 @@
 # Bugs:
 - having issues scanning qrcodes and messaged sergey
 
-#TO DO:
+# TO DO:
 - everyone is working on the presentation and demo would be done in real time 
 - everyone should update their UML 
 - document and test code
